@@ -1,0 +1,248 @@
+{
+  "total_cases": 20,
+  "overall_mean": 3.86,
+  "metrics": {
+    "accuracy": {
+      "mean": 4.85,
+      "min": 3,
+      "max": 5
+    },
+    "usefulness": {
+      "mean": 2.63,
+      "min": 1,
+      "max": 4.0
+    },
+    "tone": {
+      "mean": 3.1,
+      "min": 1.5,
+      "max": 4.6
+    },
+    "no_hallucination": {
+      "mean": 5.0,
+      "min": 5,
+      "max": 5
+    }
+  },
+  "results": [
+    {
+      "id": "case_20",
+      "composite": 3.05,
+      "grade": "C (一般)",
+      "scores": {
+        "accuracy": 3,
+        "usefulness": 1.5,
+        "tone": 3.5,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_13",
+      "composite": 3.35,
+      "grade": "C (一般)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 1.5,
+        "tone": 2.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_08",
+      "composite": 3.4,
+      "grade": "C (一般)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 1,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_07",
+      "composite": 3.55,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 2.5,
+        "tone": 1.5,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_03",
+      "composite": 3.64,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 1.8,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_12",
+      "composite": 3.64,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 1.8,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_06",
+      "composite": 3.7,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 2,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_11",
+      "composite": 3.7,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 4,
+        "usefulness": 3,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_01",
+      "composite": 3.74,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 2.0,
+        "tone": 3.2,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_02",
+      "composite": 3.85,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 2.5,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_19",
+      "composite": 3.85,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 2.5,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_09",
+      "composite": 4.0,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_04",
+      "composite": 4.06,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3,
+        "tone": 3.3,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_18",
+      "composite": 4.06,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3,
+        "tone": 3.3,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_10",
+      "composite": 4.15,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3.5,
+        "tone": 3.0,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_15",
+      "composite": 4.18,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3,
+        "tone": 3.9,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_16",
+      "composite": 4.19,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3.5,
+        "tone": 3.2,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_17",
+      "composite": 4.19,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 3.5,
+        "tone": 3.2,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_14",
+      "composite": 4.34,
+      "grade": "B (良好)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 4,
+        "tone": 3.2,
+        "no_hallucination": 5
+      }
+    },
+    {
+      "id": "case_05",
+      "composite": 4.62,
+      "grade": "A (优秀)",
+      "scores": {
+        "accuracy": 5,
+        "usefulness": 4.0,
+        "tone": 4.6,
+        "no_hallucination": 5
+      }
+    }
+  ]
+}
